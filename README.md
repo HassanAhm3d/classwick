@@ -4,7 +4,7 @@ Classwick is a free study app that runs in your browser. It has courses built in
 classes, and can hook up an AI tutor if you want one. You don't need an account, there's no server
 behind it, and your work never leaves your computer unless you send it somewhere yourself.
 
-**Use it here:** _(link goes here once GitHub Pages is on)_
+**Use it here: https://hassanahm3d.github.io/classwick/**
 
 The first time you open it, a start page explains how it works and lets you pick a subject. Type your first name if you like, and it greets you when you come back. That's all saved in your browser too.
 
