@@ -1,0 +1,38 @@
+/* public-site additions: tutor button, download toast, about dialog */
+.aibtn{margin-top:8px;min-height:36px;padding:4px 14px;border-radius:18px;border:1px solid var(--chalk);background:none;color:var(--chalk);cursor:pointer;font:inherit;font-size:14px;font-weight:700}
+.aibtn:hover{background:#ffffff1a}
+.aitoast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:min(560px,92vw);background:var(--board);color:var(--chalk);padding:10px 16px;border-radius:12px;z-index:20;font-size:14px;box-shadow:0 4px 18px #0005}
+#about h3{font-size:16px;margin:16px 0 4px}
+#about ul{margin:4px 0;padding-left:20px}
+#about li{margin:4px 0}
+.abgo{width:100%;margin-top:10px}
+#ai .opt input[type=radio],#ai .opt input[type=checkbox]{flex:none;width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0}
+.aiwarn{margin:2px 0 8px;font-size:13px;font-weight:700;opacity:.8}
+
+/* start page */
+body.welon{overflow:hidden}
+.wel{position:fixed;inset:0;z-index:15;overflow-y:auto;background:var(--bg)}
+.welhero{background:var(--board);color:var(--chalk);padding:44px 0 34px}
+.welin{max-width:960px;margin:0 auto;padding:0 22px}
+.wel h1{font-family:Kalam,cursive;font-size:56px;line-height:1.1;margin:0 0 10px}
+.weltag{font-size:20px;max-width:680px;margin:0 0 14px;opacity:.95}
+.welfacts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.welfacts span{border:1px solid #ffffff55;border-radius:16px;padding:3px 12px;font-size:14px;font-weight:700}
+.welsign{background:#ffffff12;border:1px solid #ffffff30;border-radius:14px;padding:14px 16px;max-width:520px}
+.welq{display:block;font-weight:700;font-size:17px;margin:0 0 8px}
+.welsign .inp{width:100%;box-sizing:border-box}
+.welsmall{font-size:14px;opacity:.85;margin:8px 0 0}
+.wel h2{font-size:24px;margin:30px 0 12px}
+.welsteps{padding-left:22px;margin:0;display:grid;gap:8px;font-size:16px;line-height:1.5}
+.welgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.welc{display:flex;flex-direction:column;gap:6px;text-align:left;font:inherit;color:inherit;background:var(--soft);border:2px solid transparent;border-radius:14px;padding:16px;cursor:pointer;min-height:140px}
+.welc b{font-size:18px}
+.welc span{color:var(--mute);font-size:15px;line-height:1.45;flex:1}
+.welc small{font-weight:700;font-size:13px;color:var(--ink)}
+.welc:hover,.welc:focus-visible{border-color:var(--board);outline:none}
+.welown{background:none;border:2px dashed var(--line)}
+.welfoot{color:var(--mute);font-size:14px;margin:24px 0 40px;line-height:1.5}
+.wellink{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;font-weight:700}
+.welhero .wellink{color:var(--chalk)}
+@media (max-width:600px){.wel h1{font-size:42px}.weltag{font-size:17px}.welhero{padding:30px 0 24px}}
+#about,#signout,#ai{z-index:18}
